@@ -1,4 +1,6 @@
+import 'package:cinemapedia/config/constants/enviroment.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 
 class HomeScreen extends StatefulWidget {
   
@@ -14,8 +16,10 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: const Scaffold(
-        body: Placeholder(),
+      body:  Scaffold(
+        body: Center(
+          child: Text(Enviroment.themovieDbKey),
+        ),
       ),
     );
   }
