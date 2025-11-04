@@ -12,6 +12,12 @@ final appRouter = GoRouter(
       builder: (context, state) => const HomeScreen(),
     ),
 
+    GoRoute(
+      path: '/moives/:id',
+      name: HomeScreen.name,
+      builder: (context, state) => const HomeScreen(),
+    ),
+
     
   ]
 );
